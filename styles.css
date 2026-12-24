@@ -1,0 +1,121 @@
+/* PD Gaming Labs website: studio colours, system fonts, nothing loaded from other sites. */
+:root {
+  --night: #2b1d4a;
+  --amber: #ffb627;
+  --ink: #1d1a2b;
+  --paper: #fdf6e7;
+  --muted: #5b536e;
+  --link: #6b34b8;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  -webkit-text-size-adjust: 100%;
+}
+
+body {
+  margin: 0;
+  font-family: system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+  color: var(--ink);
+  background: var(--paper);
+  line-height: 1.6;
+}
+
+header {
+  background: var(--night);
+  padding: 28px 20px;
+  text-align: center;
+}
+
+header img {
+  width: 280px;
+  max-width: 80%;
+  height: auto;
+}
+
+main {
+  max-width: 720px;
+  margin: 0 auto;
+  padding: 32px 20px 48px;
+}
+
+h1 {
+  font-size: 2rem;
+  line-height: 1.2;
+  margin: 0 0 6px;
+  color: var(--night);
+}
+
+h2 {
+  font-size: 1.2rem;
+  margin: 32px 0 8px;
+  color: var(--night);
+}
+
+a {
+  color: var(--link);
+}
+
+ul {
+  padding-left: 1.3em;
+}
+
+.subtitle {
+  margin: 0;
+  font-weight: 600;
+}
+
+.updated {
+  margin: 2px 0 24px;
+  color: var(--muted);
+  font-size: 0.95rem;
+}
+
+.summary {
+  background: #fff;
+  border-left: 6px solid var(--amber);
+  border-radius: 8px;
+  padding: 14px 18px;
+}
+
+.game {
+  display: flex;
+  gap: 20px;
+  align-items: center;
+  background: #fff;
+  border-radius: 16px;
+  padding: 20px;
+  box-shadow: 0 2px 10px rgba(43, 29, 74, 0.12);
+}
+
+.game img {
+  width: 96px;
+  height: 96px;
+  border-radius: 22px;
+  flex: none;
+}
+
+.game h2 {
+  margin: 0 0 4px;
+}
+
+.game p {
+  margin: 0 0 8px;
+}
+
+footer {
+  text-align: center;
+  color: var(--muted);
+  font-size: 0.9rem;
+  padding: 8px 20px 40px;
+}
+
+@media (max-width: 480px) {
+  .game {
+    flex-direction: column;
+    text-align: center;
+  }
+}
